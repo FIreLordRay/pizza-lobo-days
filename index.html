@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pizza Lobo, seven days a week (concept, not the official site)</title>
+<meta name="description" content="Unofficial concept redesign. What’s on tonight at Pizza Lobo: New York style pizza, cocktails and cold beer in Logan Square, Andersonville and West Loop.">
+<meta name="robots" content="noindex"> <!-- concept only: remove if this becomes the real site -->
+<meta name="theme-color" content="#22201e">
+<link rel="icon" href="img/wolf.png">
+<link rel="preload" href="fonts/big-shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="hours.js"></script>
+<script src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="concept">Concept, not the official site. <a href="https://www.pizzalobo.com">Go to pizzalobo.com</a></p>
+<header class="top">
+  <a class="mark" href="#main"><img src="img/lobo.webp" alt="Pizza Lobo" width="848" height="611"></a>
+  <nav aria-label="Main">
+    <a href="#menu">Menu</a>
+    <a href="#locations">Locations</a>
+    <a class="wide" href="#party">Party</a>
+    <a class="wide" href="#gift">Gift cards</a>
+    <a class="btn" href="#locations">Order</a>
+  </nav>
+</header>
+
+<main id="main">
+<h1 class="sr">Pizza Lobo: New York pizza in a Chicago tavern, seven days a week</h1>
+
+<div class="week">
+  <section class="day coal" id="mon" data-day="1">
+    <h2><button type="button" aria-expanded="false" aria-controls="mon-panel"><span class="when">Mondays.</span><span class="letter" aria-hidden="true">Mon</span><span class="teaser">Industry night, 8pm til close</span></button></h2>
+    <div class="panel" id="mon-panel">
+      <p class="shout">Clock<br><em>out</em></p>
+      <p class="say">Industry night, 8pm til close. Come straight from your shift, no need to change first.</p>
+      <a class="btn" href="#locations">Find your Lobo</a>
+      <div class="pic badge"><img src="img/industry-night.webp" alt="" width="426" height="243" loading="lazy"></div>
+    </div>
+  </section>
+  <section class="day gold" id="tue" data-day="2">
+    <h2><button type="button" aria-expanded="false" aria-controls="tue-panel"><span class="when">Tuesdays.</span><span class="letter" aria-hidden="true">Tue</span><span class="teaser">Wings are $1</span></button></h2>
+    <div class="panel" id="tue-panel">
+      <p class="shout">Wings<br>are <em>$1</em></p>
+      <p class="say">Tuesdays and Wednesdays. Bring napkins, or don’t.</p>
+      <a class="btn" href="#locations">Order pickup or delivery</a>
+      <div class="pic pizza"><img src="img/pizza.webp" alt="" width="1207" height="560" loading="lazy"></div>
+    </div>
+  </section>
+  <section class="day red" id="wed" data-day="3">
+    <h2><button type="button" aria-expanded="false" aria-controls="wed-panel"><span class="when">Wednesdays.</span><span class="letter" aria-hidden="true">Wed</span><span class="teaser">$1 wings, round two</span></button></h2>
+    <div class="panel" id="wed-panel">
+      <p class="shout">Wings<br><em>again</em></p>
+      <p class="say">Still $1. Same deal as Tuesday, in case Tuesday got away from you.</p>
+      <a class="btn" href="#locations">Order pickup or delivery</a>
+      <div class="pic wolf"><img src="img/wolf.png" alt="" width="300" height="359" loading="lazy"><b class="tag">$1</b></div>
+    </div>
+  </section>
+  <section class="day bone" id="thu" data-day="4">
+    <h2><button type="button" aria-expanded="false" aria-controls="thu-panel"><span class="when">Thursdays.</span><span class="letter" aria-hidden="true">Thu</span><span class="teaser">$6 Shift Beer</span></button></h2>
+    <div class="panel" id="thu-panel">
+      <p class="shout">Shift<br><em>beer</em></p>
+      <p class="say">Our lager, made with Hopewell. It’s $6 every day, but you made it to Thursday.</p>
+      <a class="btn" href="#cans">See the beer</a>
+      <div class="pic can"><img src="img/shift-beer.webp" alt="" width="318" height="529" loading="lazy"><b class="tag">$6</b></div>
+    </div>
+  </section>
+  <section class="day coal" id="fri" data-day="5">
+    <h2><button type="button" aria-expanded="false" aria-controls="fri-panel"><span class="when">Fridays.</span><span class="letter" aria-hidden="true">Fri</span><span class="teaser">Order online before 5</span></button></h2>
+    <div class="panel" id="fri-panel">
+      <p class="shout">Call<br><em>it in</em></p>
+      <p class="say">Online orders stop at 5pm, 4pm in West Loop. After that, call it in or come sit down.</p>
+      <a class="btn" href="#locations">Order or call</a>
+      <div class="pic photo"><img src="img/sharing.webp" alt="" width="1000" height="1000" loading="lazy"></div>
+    </div>
+  </section>
+  <section class="day gold" id="sat" data-day="6">
+    <h2><button type="button" aria-expanded="false" aria-controls="sat-panel"><span class="when">Saturdays.</span><span class="letter" aria-hidden="true">Sat</span><span class="teaser">Bocce on the patio</span></button></h2>
+    <div class="panel" id="sat-panel">
+      <p class="shout">Dog<br><em>day</em></p>
+      <p class="say">Bring yours. There’s bocce, a firepit and good company on the Logan Square patio.</p>
+      <a class="btn" href="#locations">Find your Lobo</a>
+      <div class="pic photo"><img src="img/drinks-table.webp" alt="" width="800" height="1000" loading="lazy"></div>
+    </div>
+  </section>
+  <section class="day red" id="sun" data-day="0">
+    <h2><button type="button" aria-expanded="false" aria-controls="sun-panel"><span class="when">Sundays.</span><span class="letter" aria-hidden="true">Sun</span><span class="teaser">The Wolf Pack, $15</span></button></h2>
+    <div class="panel" id="sun-panel">
+      <p class="shout">Wolf<br><em>Pack</em></p>
+      <p class="say">10 inch cheese pizza, High Life, whiskey shot. $15 all day, every day, but especially today.</p>
+      <a class="btn" href="#locations">Order pickup or delivery</a>
+      <div class="pic pack"><img src="img/wolf-pack.webp" alt="" width="1619" height="1157" loading="lazy"><b class="tag">$15</b></div>
+    </div>
+  </section>
+</div>
+<script>startWeek()</script>
+
+<section class="any" aria-labelledby="any-h">
+  <h2 id="any-h">Any day</h2>
+  <ul>
+    <li><b>$15</b> The Wolf Pack: 10 inch cheese pizza, High Life, whiskey shot</li>
+    <li><b>$6</b> Shift Beer, made with Hopewell</li>
+    <li><b>99¢</b> Cheese slice with any Miami Vice</li>
+  </ul>
+</section>
+
+<section class="locations" id="locations" aria-labelledby="loc-h">
+  <h2 id="loc-h">Pick your Lobo</h2>
+  <div class="locs">
+    <article data-loc="ls">
+      <h3>Logan Square</h3>
+      <p class="status" data-status hidden></p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+Lobo+3000+W+Fullerton+Ave+Chicago+IL+60647">3000 W Fullerton Ave, Chicago 60647</a></p>
+      <p>Noon to midnight, every day.<br>Slices only after 11pm.</p>
+      <p class="act"><a class="btn" data-order href="https://order.toasttab.com/online/pizza-lobo-logan-square">Order<span class="sr"> online from Logan Square</span></a> <a class="btn line" href="tel:+13122651745">312-265-1745</a></p>
+      <p class="fine" data-note>Online ordering stops at 5pm Friday and Saturday. Phone pickup runs all day.</p>
+    </article>
+    <article data-loc="av">
+      <h3>Andersonville</h3>
+      <p class="status" data-status hidden></p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+Lobo+5457+N+Clark+St+Chicago+IL+60640">5457 N Clark St, Chicago 60640</a></p>
+      <p>Noon to midnight, every day.<br>Slices only after 11pm.</p>
+      <p class="act"><a class="btn" data-order href="https://order.toasttab.com/online/pizza-lobo-andersonville-5457-north-clark-street">Order<span class="sr"> online from Andersonville</span></a> <a class="btn line" href="tel:+13125489576">312-548-9576</a></p>
+      <p class="fine" data-note>Online ordering stops at 5pm Friday and Saturday. Phone pickup runs all day.</p>
+    </article>
+    <article data-loc="wl">
+      <h3>West Loop</h3>
+      <p class="status" data-status hidden></p>
+      <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Pizza+Lobo+165+N+Morgan+St+Chicago+IL+60607">165 N Morgan St, Chicago 60607</a></p>
+      <p>11am to 1am, every day.<br>Slices only after midnight.</p>
+      <p class="act"><a class="btn" data-order href="https://order.toasttab.com/online/pizza-lobo-west-loop-new-165-north-morgan-street">Order<span class="sr"> online from West Loop</span></a> <a class="btn line" href="tel:+13128953033">312-895-3033</a></p>
+      <p class="fine" data-note>Online ordering stops at 4pm Thursday through Saturday. Phone pickup runs all day.</p>
+    </article>
+  </div>
+</section>
+
+<section class="menu" id="menu" aria-labelledby="menu-h">
+  <h2 id="menu-h">The menu</h2>
+  <div id="food"><noscript><p>Please turn on JavaScript to see the menu, or call us: 312-265-1745.</p></noscript></div>
+  <fieldset class="picker">
+    <legend>What we’re pouring in</legend>
+    <label><input type="radio" name="at" value="ls" checked><span>Logan Square</span></label>
+    <label><input type="radio" name="at" value="av"><span>Andersonville</span></label>
+    <label><input type="radio" name="at" value="wl"><span>West Loop</span></label>
+  </fieldset>
+  <div id="drinks"></div>
+</section>
+
+<div class="pair">
+  <section class="gold" id="party" aria-labelledby="party-h">
+    <h2 id="party-h">Nine or more?</h2>
+    <p>Book a table. Eight or fewer, just walk in.</p>
+    <ul>
+      <li><a href="https://www.exploretock.com/pizzalobo">Book Logan Square</a></li>
+      <li><a href="https://www.exploretock.com/pizza-lobo-andersonville">Book Andersonville</a></li>
+      <li><a href="https://www.exploretock.com/pizza-lobo-west-loop">Book West Loop</a></li>
+      <li><a href="https://www.pizzalobo.com/party">Private events and really big groups</a></li>
+    </ul>
+  </section>
+  <section class="red" id="gift" aria-labelledby="gift-h">
+    <h2 id="gift-h">Give someone pizza</h2>
+    <p>Gift cards are sold by location, so pick the one they go to.</p>
+    <ul>
+      <li><a href="https://www.toasttab.com/pizza-lobo-logan-square/giftcards">Logan Square gift card</a></li>
+      <li><a href="https://www.toasttab.com/pizza-lobo-andersonville-5457-north-clark-street/giftcards">Andersonville gift card</a></li>
+      <li><a href="https://order.toasttab.com/egiftcards/pizza-lobo-west-loop-new-165-north-morgan-street">West Loop gift card</a></li>
+    </ul>
+  </section>
+</div>
+</main>
+
+<footer>
+  <img src="img/wolf.png" alt="" width="300" height="359" loading="lazy">
+  <p>Concept redesign for a pitch. Not the live Pizza Lobo website. The Pizza Lobo name, logo and photos belong to their owners.</p>
+  <p><a href="https://instagram.com/pizzalobo_">Instagram</a> <a href="https://www.pizzalobo.com">pizzalobo.com</a></p>
+</footer>
+<script src="menu-data.js"></script>
+<script>startPage()</script>
+</body>
+</html>
