@@ -50,7 +50,7 @@ h2, h3 { font: 900 clamp(3rem, 7.5vw, 6.5rem)/.9 var(--big); letter-spacing: -.0
 .now a { text-decoration: none; }
 .pic { position: relative; margin: 1.5rem auto 0; }
 .pic img { width: 100%; height: 100%; object-fit: cover; }
-.pizza { width: 118%; margin-inline: -9%; }
+.chase { width: min(100%, 32rem); margin-bottom: -1.75rem; }
 .wolf { width: 13.5rem; }
 .can { width: 10.5rem; rotate: 7deg; }
 .badge { width: 92%; }
@@ -87,13 +87,15 @@ h2, h3 { font: 900 clamp(3rem, 7.5vw, 6.5rem)/.9 var(--big); letter-spacing: -.0
   .js .panel { --w: calc(100cqw - 6 * var(--tab)); --foot: 5rem; --k: .262; --tall: calc(var(--h) - var(--foot)); position: relative; width: var(--w); height: 100%; padding: calc(var(--h) * .155) var(--pad) var(--foot); opacity: 0; }
   .js .open .panel { opacity: 1; }
   .js .shout { font-size: min(var(--w) * var(--k), (var(--h) * .845 - 15.5rem) / 1.72); }
+  .js #tue .shout { --k: .245; }
+  .js #tue .say { max-width: 22rem; }
   .js #wed .shout { --k: .235; }
   .js .now { position: absolute; inset: auto 0 0; display: grid; grid-template-columns: repeat(3, 1fr); align-items: center; gap: 1.5rem; height: var(--foot); margin: 0; padding: 0 var(--pad); border-top: 2px solid; background: var(--bg); line-height: 1.35; }
   .js .now li { display: block; border: 0; }
   .js .now :is(a, span) { display: block; padding: 0; }
   .js .now span { font-weight: 500; }
   .js .pic { position: absolute; z-index: -1; right: 0; bottom: var(--foot); height: auto; margin: 0; }
-  .js .pizza { right: -9%; bottom: 0; width: 66%; rotate: -7deg; }
+  .js .chase { right: 1%; width: min(50%, var(--tall)); }
   .js .wolf { right: 4%; bottom: 0; width: min(40%, var(--tall) * .74); }
   .js .can { right: 7%; bottom: 0; width: min(30%, var(--tall) * .5); }
   .js .badge { right: 2%; bottom: calc(var(--foot) + 6%); width: 43%; rotate: -5deg; }
